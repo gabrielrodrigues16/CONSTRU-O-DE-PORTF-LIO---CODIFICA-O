@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfólio - Desenvolvedor    </title>
+    <meta name="description" content="Portfólio profissional de desenvolvedor full stack">
+    <meta name="keywords" content="desenvolvedor, full stack, react, javascript, typescript">
+    <link rel="stylesheet" href="style.css">
+    <script defer src="script.js"></script>
+</head>
+<body>
+
+    <header class="header">
+        <nav class="nav">
+            <div class="logo">Portfólio</div>
+            <ul class="nav-links">
+                <li><a href="#inicio">Início</a></li>
+                <li><a href="#sobre">Sobre</a></li>
+                <li><a href="#habilidades">Habilidades</a></li>
+                <li><a href="#projetos">Projetos</a></li>
+                <li><a href="#contato">Contato</a></li>
+                <li>    <div class="switch" id="switchTema"></div></li>
+            </ul>
+        </nav>
+    </header>
+
+    
+    <section id="inicio" class="hero">
+        
+        <div class="hero-content">
+            <h1 class="hero-nome">Gabriel Rodrigues da Silva</h1>
+            <h3 class="hero-titulo">Desenvolvedor</h3>
+            <p class="hero-descricao">
+                Transformando ideias em soluções digitais inovadoras e experiências únicas para usuários.
+            </p>
+            <div class="hero-buttons">
+                <a href="#projetos" class="btn btn-primary">Ver Projetos</a>
+                <a href="#contato" class="btn btn-secondary">Contato</a>
+            </div>
+        </div>
+        <div class="hero-image">
+            <div ><img class="portifolio-foto" src="imagem.jpg" alt="" width="350px" height="500px" ></div>
+        </div>
+    </section>
+
+
+    <div class="container">
+    <section id="sobre" class="about">
+            <h2 class="section-titulo">Sobre <span class="banana">Mim</span></h2>
+            <div class="about-content">
+                <div class="about-text">
+                    <p>Sou apaixonado por tecnologia e sempre busco transformar ideias em soluções práticas. Tenho experiência em desenvolvimento web full stack, com foco em criar aplicações modernas e eficientes.</p>
+                    <p>Meu objetivo é evoluir constantemente como profissional de TI e contribuir em projetos que gerem impacto real para pessoas e empresas.</p>
+                </div>
+                <div class="stats">
+                 
+                 
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="habilidades">
+        <div class="container">
+            <h2 class="section-titulo"><span class="banana">Habilidades</span></h2>
+            <div class="habilidade1">
+                <div class="habilidades2">HTML</div>
+                <div class="habilidades2">C#</div>
+                <div class="habilidades2">MySQL</div>
+                <div class="habilidades2">CSS</div>
+                <div class="habilidades2">Designer</div>
+                <div class="habilidades2">Basico Inglês</div>
+              </div>
+        </div>
+    </section>
+
+
+    <section id="projetos" class="projetos">
+        <div class="container">
+            <h2 class="section-titulo">Meus <span class="banana">Projetos</span></h2>
+            <div class="projeto-grid">
+                <div class="projeto-card">
+                    <div class="projeto-icon"></div>
+                    <h3>portfólio</h3>
+                    <p>Um portfólio é uma compilação de amostras de trabalho, projetos e evidências de habilidades e realizações, usada para demonstrar competência a potenciais empregadores ou clientes</p>
+                    <div class="project-tech">
+                        
+                    </div>
+                </div>
+                <div class="projeto-card">
+                    <div class="projeto-icon"></div>
+                    <h3>E-commerce Platform</h3>
+                    <p>Plataforma de e-commerce com carrinho e sistema de pagamento.</p>
+                    <div class="projeto-tech">
+                      
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+    <section id="contato" class="contact">
+        <div class="container">
+            <h2 class="section-titulo">Entre em <span class="banana">Contato</span></h2>
+            <div class="contato-conteiner">
+                <div class="contato-info">
+                    <div class="container-item">
+                        <strong>Email:</strong> gr165894@gmail.com
+                    </div>
+                    <div class="container-item">
+                        <strong>Telefone:</strong> (31) 98640-7806
+                    </div>
+                    <div class="container-item">
+                        <strong>Localização:</strong> Minas Gerais, BH
+                    </div>
+                    <div class="container-item">
+               
+                        <a href="https://github.com/gabrielrodrigues16">
+                        <button type="submit">github</button></a>
+
+                    </div>
+                </div>
+                <form>
+                    <label for="nome">Nome*</label>
+                    <input type="text" id="nome" name="nome" required>
+            
+                    <label for="email">Email*</label>
+                    <input type="email" id="email" name="email" required>
+            
+                    <label for="mensagem">Mensagem*</label>
+                    <input type="text" id="mensagem" name="mensagem" required>
+
+                    
+            
+                    <button type="submit">Enviar</button>
+                  </form>
+            </div>
+        </div>
+    </section>
+
+
+
+
+    <footer class="footer">
+        <div class="container">
+            <p>&copy; 2024 Meu Portfólio. Todos os direitos reservados.</p>
+        </div>
+    </footer>
+</body>
+</html>
